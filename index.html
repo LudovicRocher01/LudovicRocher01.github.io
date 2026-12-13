@@ -1,1 +1,339 @@
-<span>Hello World !</span>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludovic Rocher portfolio</title>
+<meta name="claude:search" content="Portfolio d'un ingénieur full-stack et mobile présentant ses applications publiées sur l'App Store et Google Play. Une page d'accueil en grille de téléphones, puis une page par application avec captures d'écran, problème résolu, fonctionnalités, stack technique et liens vers les stores. Ressemble à un site personnel de développeur ou à une vitrine de projets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800&family=Instrument+Sans:wght@400;500;600&family=Fraunces:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;700&family=Nunito:wght@400;600;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f4efe9);--mute:light-dark(#5b5753,#b4aca4);--line:light-dark(#e6e1dc,#2c2420);--acc:light-dark(#ff4a1c,#ff6a3d);--card:light-dark(#f6f3f0,#1c1512)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav.top .me{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:22px;text-decoration:none;margin-right:auto}
+nav.top .apps{display:flex;gap:4px;overflow-x:auto}
+nav.top .apps a{flex:none;text-decoration:none;font-size:14.5px;padding:10px 10px;border-radius:8px;color:var(--mute)}
+nav.top .apps a:hover,nav.top .apps a[aria-current]{color:var(--ink);background:var(--card)}
+@media(max-width:760px){nav.top .wrap{flex-wrap:wrap;gap:4px}nav.top .apps{width:100%;margin-inline:-10px}}
+</style>
+<nav class="top" aria-label="Navigation">
+  <div class="wrap">
+    <a class="me" href="#accueil">Ludovic Rocher</a>
+    <div class="apps" id="navApps">
+      <a href="#glow">Glow</a>
+      <a href="#mon-petit-cuistot">Mon Petit Cuistot</a>
+      <a href="#tri-nice">Tri Nice</a>
+      <a href="#theodore-properties">Theodore Properties</a>
+      <a href="#spicy-map">Spicy Map</a>
+    </div>
+  </div>
+</nav>
+
+<main id="home">
+<style>
+.hero{background:var(--acc);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,7vw,92px);letter-spacing:-.01em}
+.hero .role{font-size:clamp(19px,2.2vw,24px);font-weight:600;margin:14px 0 18px}
+.hero p{max-width:34em;margin:0 0 22px;font-size:17px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:28px;margin:0 0 26px}
+.hero .facts b{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:46px;line-height:1}
+.hero .facts span{font-size:14px;opacity:.9}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15.5px;border:2px solid currentColor}
+.btn.solid{background:#111;color:#fff;border-color:#111}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.fan{position:relative;height:clamp(360px,46vw,600px)}
+.fan a{position:absolute;bottom:0;width:31%;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .25s}
+.fan a:hover{transform:translateY(-12px)}
+.fan img{width:100%}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fan{height:78vw;max-height:460px}}
+</style>
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Ludovic Rocher</h1>
+      <div class="role">Ingénieur full-stack · Mobile &amp; IA</div>
+      <p>Ingénieur diplômé de Polytech Lyon (2024), aujourd'hui ingénieur d'études et développement chez BSC à Paris. En parallèle, je conçois, développe et publie mes propres applications mobiles, de la maquette à la mise en ligne sur les stores, et j'en réalise pour des clients en freelance.</p>
+      <div class="facts">
+        <div><b>5</b><span>applications publiées</span></div>
+        <div><b>2</b><span>stores : App Store, Google Play</span></div>
+        <div><b>3</b><span>stacks : Flutter, Swift, web</span></div>
+      </div>
+      <div class="ctas">
+        <a class="btn solid" href="#apps">Voir les applications</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="fan" id="fan" aria-label="Aperçu des applications"></div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px;margin-top:28px}
+.grid h2,.sect h2{font-size:clamp(34px,4.4vw,50px)}
+.app{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start;padding:18px;border-radius:18px;background:var(--card);text-decoration:none;transition:transform .2s}
+.app:hover{transform:translateY(-3px)}
+.app .shot{border-radius:12px;overflow:hidden;aspect-ratio:9/19.5;background:var(--b)}
+.app .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.app h3{font-size:28px;display:flex;align-items:center;gap:10px}
+.app h3 img{width:30px;height:30px;border-radius:8px;object-fit:cover}
+.app .kind{font-size:14px;color:var(--mute);margin:4px 0 8px}
+.app p{margin:0 0 12px;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;list-style:none}
+.chips li{font-size:13.5px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.app .more{display:inline-block;margin-top:12px;font-weight:600;color:var(--acc)}
+</style>
+<section class="band" id="apps">
+  <div class="wrap">
+    <h2>Applications publiées</h2>
+    <p style="color:var(--mute);margin:10px 0 0;max-width:46em">Chaque projet a sa page : captures d'écran, problème résolu, fonctionnalités, stack technique et liens vers les stores.</p>
+    <div class="grid" id="appGrid"></div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px;margin-top:24px}
+.skills h3{font-size:24px;margin-bottom:10px}
+.skills p{margin:0 0 10px;color:var(--mute);font-size:15.5px}
+.contact{background:#111;color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
+.contact h2{font-size:clamp(34px,4.4vw,50px)}
+.contact p{margin:10px 0 0;opacity:.8;max-width:36em}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn.solid{background:var(--acc);border-color:var(--acc)}
+</style>
+<section class="band sect">
+  <div class="wrap">
+    <h2>Ce que ces projets montrent</h2>
+    <div class="skills">
+      <div><h3>Mobile multiplateforme</h3><p>Flutter et Dart en production sur iOS et Android : localisation en plusieurs langues, accessibilité, tablettes, achats intégrés et abonnements.</p><ul class="chips"><li>Flutter</li><li>Dart</li><li>Provider</li><li>Hive</li></ul></div>
+      <div><h3>iOS natif</h3><p>Swift et SwiftUI avec les frameworks système : cartes avec regroupement de milliers de points, widgets, Siri et Raccourcis, Live Activities.</p><ul class="chips"><li>Swift</li><li>SwiftUI</li><li>MapKit</li><li>WidgetKit</li><li>App Intents</li></ul></div>
+      <div><h3>Backend et IA</h3><p>Authentification, synchronisation et notifications avec Supabase et Firebase ; génération de recettes et analyse de texte avec l'API OpenAI.</p><ul class="chips"><li>Supabase</li><li>Firebase</li><li>OpenAI API</li><li>RevenueCat</li><li>Amplitude</li></ul></div>
+      <div><h3>Publication de bout en bout</h3><p>Fiches des stores, captures, mises à jour, politiques de confidentialité et sites vitrines de chaque application.</p><ul class="chips"><li>App Store Connect</li><li>Play Console</li><li>HTML / CSS / JS</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Contact</h2>
+      <p>Ingénieur full-stack orienté mobile et IA, basé en région parisienne.</p>
+    </div>
+    <div class="ctas">
+      <a class="btn solid" href="https://www.malt.fr/profile/ludovicrocher" target="_blank" rel="noopener">Profil Malt</a>
+      <a class="btn" href="https://github.com/LudovicRocher01" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="#apps">Les applications</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+#page{display:none;background:var(--bg);color:var(--ink);font-family:var(--bf,inherit)}
+#page h1,#page h2,#page h3,#page .figs b,#page .pn b{font-family:var(--hf);font-weight:var(--hw,800);font-style:var(--hs,normal)}
+#page .feat li{background:var(--card);border:1px solid var(--line)}
+#page .figs div{background:var(--card);border:1px solid var(--line)}
+#page .feat b{color:var(--fb,inherit)}
+.feat li.m{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:12px;align-items:center}
+.feat li.m img{width:64px;height:auto}
+.ph .hm{height:clamp(110px,14vw,160px);width:auto;margin-left:auto;align-self:end}
+.ph h1.neon{text-shadow:0 0 18px rgba(240,13,156,.75),0 0 42px rgba(13,248,240,.35)}
+body.detail #home{display:none}body.detail #page{display:block}
+.ph{background:var(--b);color:var(--t)}
+.ph .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.ph .back{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600;opacity:.85}
+.ph .id{display:flex;align-items:center;gap:16px;margin:14px 0 12px}
+.ph .id img{width:72px;height:72px;border-radius:18px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.25);background:#fff}
+.ph h1{font-size:clamp(44px,6.4vw,80px)}
+.ph .kind{font-size:15px;opacity:.85;margin-top:4px}
+.ph .tag{font-size:clamp(19px,2.2vw,24px);font-weight:500;margin:0 0 22px;max-width:28em}
+.stores{display:flex;flex-wrap:wrap;gap:10px}
+.store{display:inline-flex;flex-direction:column;justify-content:center;min-height:52px;padding:8px 18px;border-radius:12px;background:#000;color:#fff;text-decoration:none;line-height:1.15;border:1px solid rgba(255,255,255,.25)}
+.store small{font-size:12px;opacity:.8}.store b{font-size:17px}
+.store.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.note{font-size:14px;opacity:.85;margin-top:12px;max-width:32em}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}
+.shots figure{flex:0 0 clamp(170px,22vw,240px);margin:0;scroll-snap-align:start;border-radius:20px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.28);background:#fff}
+.shots figure.wide{flex-basis:clamp(280px,44vw,480px)}
+.ctrl{display:flex;gap:8px;justify-content:flex-end}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:2px solid currentColor;background:transparent;color:inherit;font-size:20px;cursor:pointer}
+@media(max-width:860px){.ph .wrap{grid-template-columns:minmax(0,1fr)}}
+.body .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.body h2{font-size:clamp(30px,3.6vw,40px);margin:0 0 12px}
+.body section+section{margin-top:40px}
+.body p{margin:0 0 12px;max-width:40em}
+.feat{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.feat li{padding:14px 16px;border-radius:14px;background:var(--card)}
+.feat b{display:block;font-size:16.5px}
+.feat span{color:var(--mute);font-size:15.5px}
+.side{display:grid;gap:28px;align-content:start}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs div{padding:14px;border-radius:14px;background:var(--card)}
+.figs b{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:38px;line-height:1;color:var(--k)}
+.figs span{font-size:14px;color:var(--mute)}
+.stack dl{margin:0;display:grid;gap:12px}
+.stack dt{font-weight:600;font-size:15px}
+.stack dd{margin:4px 0 0}
+.role p{color:var(--mute);font-size:15.5px}
+@media(max-width:860px){.body .wrap{grid-template-columns:minmax(0,1fr)}}
+.pn{border-top:1px solid var(--line)}
+.pn .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.pn a{display:flex;flex-direction:column;text-decoration:none;min-height:44px}
+.pn small{color:var(--mute)}.pn b{font-family:"Sofia Sans Condensed",sans-serif;font-size:30px}
+.pn a:last-child{text-align:right;margin-left:auto}
+</style>
+<div id="page"></div>
+
+<script>
+{
+const A=[
+{id:'glow',th:{hf:'Nunito, sans-serif',hw:900,bf:'Nunito, sans-serif',bg:'#0d0221',ink:'#ffffff',mute:'rgba(255,255,255,.72)',card:'rgba(255,255,255,.06)',line:'rgba(255,255,255,.14)',fb:'#0DF8F0',neon:1},chips:['Flutter','Firestore','RevenueCat'],name:'Glow',icon:'img/glow-icon.webp',kind:'Jeu de soirée · iOS et Android · Flutter',b:'radial-gradient(120% 90% at 85% 0%,#4a0f7a 0%,#070338 55%,#0d0221 100%)',t:'#ffffff',k:'#e0179b',
+tag:'Un jeu de soirée multijoueur qui tient sur un seul téléphone, pensé pour lancer et animer une soirée entre amis.',
+short:'Jeu de soirée sur un seul téléphone : 8 modes, plus de 3 000 cartes, jusqu’à 20 joueurs.',
+shots:['glow-1','glow-2','glow-3','glow-4'],
+stores:[['App Store','https://apps.apple.com/fr/app/glow-le-jeu-ultime-de-soir%C3%A9e/id6747672854'],['Google Play','https://play.google.com/store/apps/details?id=com.ludovicrocher.Alkool2']],
+site:['glow-app.fr','https://glow-app.fr'],
+note:'Application réservée aux 18 ans et plus.',
+problem:['Les jeux de soirée en cartes physiques sont limités, s’usent vite et se répètent. Glow regroupe tout dans le téléphone qu’on fait passer : on ajoute les joueurs, on choisit un mode, et l’application gère les tours, les rôles et les règles.','L’application fonctionne hors connexion, sans publicité, avec un modèle freemium : un mode classique gratuit et des modes supplémentaires avec l’abonnement Premium.'],
+feat:[['8 modes de jeu','Classique, Compétition (quiz avec score), Couple, Duo, Mix, et deux vrais jeux de cartes : le Palmier et le Bus.'],['Le Palmier','52 cartes holographiques disposées en cercle, une règle par carte ; l’application suit les rôles actifs. Règles modifiables en Premium.'],['Plus de 3 000 cartes','15 thèmes ; une carte ne revient pas tant que toute la pioche n’a pas été jouée, même d’une partie à l’autre.'],['Joueurs et personnages','Jusqu’à 10 joueurs (20 en Premium), ajout en pleine partie, écran de fin partageable en image.'],['Accessibilité et iPad','VoiceOver, taille de texte du système, réduction des animations et mise en page dédiée aux tablettes.']],
+figs:[['8','modes de jeu'],['3 000+','cartes'],['3','langues : FR, EN, ES'],['2.1','version actuelle']],
+stack:[['Application','Flutter, Dart, Provider'],['Données','Cloud Firestore, préférences locales'],['Monétisation','Abonnement via RevenueCat'],['Analyse','Amplitude, demande d’avis intégrée'],['Site vitrine','HTML, CSS, JavaScript, traduit en 3 langues']],
+role:'Projet personnel : conception du jeu, design, développement, contenu des cartes, site vitrine et publication sur les deux stores.'},
+
+{id:'mon-petit-cuistot',th:{hf:'Fraunces, Georgia, serif',hw:600,hs:'italic',bf:'"DM Sans", system-ui, sans-serif',bg:'light-dark(#fbf4e9,#1c1512)',ink:'light-dark(#3b2a22,#f4e8d8)',mute:'light-dark(#6f5b50,#c9b8a8)',card:'light-dark(#fffdf8,#29201b)',line:'light-dark(#eadccb,#3a2d24)',fb:'light-dark(#a34d2a,#f2a781)'},hm:'cuistot-hello',masc:['cuistot-idea','cuistot-fridge','cuistot-shopping','cuistot-timer','cuistot-reading'],chips:['Flutter','Supabase','OpenAI'],name:'Mon Petit Cuistot',icon:'img/mpc-icon.webp',kind:'Cuisine · iPhone · Flutter et IA',b:'light-dark(#f4eadb,#33281f)',t:'light-dark(#3b2a22,#f4e8d8)',k:'light-dark(#c8643b,#e08257)',
+tag:'Un carnet de recettes et une cuisine bien rangée, avec un petit chef qui aide à trouver quoi cuisiner.',
+short:'Carnet de recettes, menu, courses et stock reliés entre eux, avec des suggestions générées par IA.',
+shots:['mpc-1','mpc-2','mpc-3','mpc-4'],
+stores:[['App Store','https://apps.apple.com/fr/app/mon-petit-cuistot-recettes/id6836373364']],
+site:['monpetitcuistot.fr','https://monpetitcuistot.fr'],
+problem:['Savoir quoi cuisiner avec ce qu’on a, planifier sa semaine et faire ses courses sans oublier ni gaspiller demande plusieurs applications qui ne communiquent pas entre elles.','Mon Petit Cuistot relie le carnet de recettes, le menu de la semaine, la liste de courses et le stock. L’IA propose des recettes selon les envies, les préférences et le contenu du frigo, et range le stock à partir d’une simple phrase.'],
+feat:[['Suggestions de recettes par IA','À partir d’une envie, d’un ingrédient à finir ou du stock, en tenant compte du régime et des ingrédients à éviter.'],['Stock en langage naturel','« 4 œufs, du lait à finir vendredi » ou scan du code-barres ; rappels avant les dates limites.'],['Menu et courses liés','Liste de courses calculée depuis le menu, rangée par rayon, sans ce qui est déjà en stock ; mode magasin.'],['Mode « Je cuisine »','Une étape à la fois, écran allumé ; les minuteurs continuent téléphone verrouillé et s’affichent sur l’écran verrouillé.'],['Guide et partage','Plus de 90 fiches techniques disponibles hors connexion ; partage d’une recette par lien, lisible sans l’application.']],
+figs:[['90+','fiches du guide'],['IA','suggestions et analyse du stock'],['1.0.1','version actuelle'],['iPhone','plateforme']],
+stack:[['Application','Flutter, Dart, Hive (cache local)'],['Backend','Supabase : authentification, synchronisation'],['IA','API OpenAI'],['Connexion','Sign in with Apple, Google Sign-In'],['iOS','Live Activities, notifications locales, scan de codes-barres'],['Site','monpetitcuistot.fr, pages de partage de recettes']],
+role:'Projet personnel : conception produit, identité visuelle et mascotte, développement, backend, intégration IA, site et publication.'},
+
+{id:'tri-nice',chips:['Swift','SwiftUI','MapKit'],name:'Tri Nice',icon:'img/tri-icon.webp',kind:'Utilitaire · iPhone et iPad · Swift natif',b:'#16a34a',t:'#ffffff',k:'#15803d',
+tag:'Trouver en un geste le point de tri le plus proche dans la métropole de Nice.',
+short:'Carte des 3 000 conteneurs de tri de la métropole niçoise, widget et Siri. En Swift natif.',
+shots:['tri-1','tri-2','tri-3','tri-4'],
+stores:[['App Store','https://apps.apple.com/fr/app/tri-nice/id6747729928']],
+problem:['Les données des points d’apport volontaire de la Métropole Nice Côte d’Azur sont publiques, mais peu pratiques à consulter au moment de sortir ses déchets.','Tri Nice les affiche sur une carte fluide, indique le conteneur le plus proche pour chaque type de déchet et répond à la question « où jeter ceci ? », même sans connexion. Aucune donnée personnelle n’est collectée.'],
+feat:[['Carte des conteneurs','Plus de 3 000 points (verre, papier, emballages, textile, ordures ménagères) avec regroupement automatique.'],['Le plus proche','Distance et temps à pied pour chaque type, itinéraire dans l’application ou dans Plans et Google Maps.'],['« Où jeter… ? »','Recherche hors connexion parmi des dizaines d’objets du quotidien.'],['Déchetteries','Horaires, téléphone et indication « ouvert / fermé » en temps réel.'],['Intégration iOS','Widget d’écran d’accueil et verrouillé, Siri et Raccourcis, design Liquid Glass sur iOS 26, mode sombre, VoiceOver.']],
+figs:[['3 000+','conteneurs'],['0','donnée collectée'],['2.0','version actuelle'],['iOS 17.6+','compatibilité']],
+stack:[['Langage','Swift, SwiftUI (Observation)'],['Carte','MapKit, MKMapView avec clustering natif'],['Système','WidgetKit, App Intents'],['Données','Open data de la Métropole Nice Côte d’Azur']],
+role:'Projet personnel : développement natif iOS, traitement des données ouvertes, design et publication. Application indépendante, non officielle.'},
+
+{id:'theodore-properties',th:{hf:'"Cormorant Garamond", Georgia, serif',hw:600,bf:'Montserrat, system-ui, sans-serif',bg:'light-dark(#faf7f1,#100e0b)',ink:'light-dark(#141414,#f5efe4)',mute:'light-dark(#5f584d,#b9ae9c)',card:'light-dark(#f1ece2,#1b1813)',line:'light-dark(#e3dccd,#2c271f)',fb:'light-dark(#8a6a2e,#d1b177)'},chips:['Flutter','IA','Client'],name:'Theodore Properties',icon:'img/tp-icon.webp',kind:'Mission freelance · iOS et Android · Flutter et IA',b:'#0f0f0f',t:'#f5efe4',k:'#b08d4a',
+tag:'Une application de conciergerie numérique pour une société de gestion de villas sur la Côte d’Azur.',
+short:'Application client de conciergerie de villas : espaces propriétaire et locataire, assistant IA.',
+shots:['tp-1','tp-2','tp-3'],
+stores:[],
+note:'Application publiée sur l’App Store et Google Play sous le compte du client.',
+problem:['Les propriétaires et locataires des villas gérées par Theodore Properties passaient par des échanges dispersés pour suivre les interventions, consulter les documents ou réserver un service.','L’application leur donne un espace unique : une interface propriétaire et une interface locataire, en français et en anglais, avec un assistant conciergerie basé sur l’IA.'],
+feat:[['Deux espaces','Une même connexion, une interface propriétaire et une interface locataire.'],['Suivi des villas','Interventions passées, en cours et planifiées ; documents (factures, devis, rapports) ; choix de la villa pour les propriétaires qui en ont plusieurs.'],['Conciergerie','Services à la demande (chauffeur privé, chef, etc.), demande par e-mail ou appel direct.'],['Assistant IA','Un assistant conversationnel qui répond aux questions des clients.'],['Bilingue','Interface en français et en anglais.']],
+figs:[['2','mois de développement'],['2','espaces utilisateurs'],['2','langues'],['2','stores']],
+stack:[['Application','Flutter, Dart'],['IA','Assistant conversationnel'],['Cadre','Mission freelance via ma micro-entreprise']],
+role:'Mission réalisée seul pour le client, à partir de son cahier des charges : conception, développement et publication.'},
+
+{id:'spicy-map',chips:['Flutter','Supabase','Firebase'],name:'Spicy Map',icon:'img/spicy-icon.webp',kind:'Réseau social géolocalisé · iOS et Android · Flutter',b:'#ff2d87',t:'#ffffff',k:'#e0116c',
+tag:'Une application sociale de cartographie de souvenirs géolocalisés, avec gestion fine de la visibilité.',
+short:'Carte sociale de souvenirs géolocalisés : authentification sociale, notifications, gamification.',
+shots:['spicy-1'],wide:true,
+stores:[['App Store','https://apps.apple.com/app/6755118541'],['Google Play','https://play.google.com/store/apps/details?id=com.ludovicrocher.spicymap']],
+note:'Application réservée aux adultes.',
+problem:['Spicy Map permet de garder ses souvenirs sous forme de carte personnelle : chaque entrée est placée sur la carte, enrichie de détails et de photos, et partagée selon le niveau choisi.','Le projet m’a permis de construire une application sociale complète : comptes, amis, contenu public ou privé, modération et notifications.'],
+feat:[['Carte personnalisée','Google Maps avec un style sur mesure ; filtre public, amis ou privé.'],['Social','Ajout d’amis, identification d’autres utilisateurs, réactions, signalement de contenu.'],['Gamification','Succès, statistiques de profil et un mini-jeu caché développé avec Flame.'],['Comptes','Connexion avec Google, Apple ou Facebook, photo de profil recadrée, tutoriel guidé.'],['Notifications','Notifications push et locales.']],
+figs:[['3','fournisseurs de connexion'],['2','stores'],['1','mini-jeu Flame'],['FR/EN','localisation']],
+stack:[['Application','Flutter, Dart, Provider'],['Backend','Supabase'],['Notifications','Firebase Cloud Messaging, notifications locales'],['Carte','Google Maps, géolocalisation'],['Connexion','Google, Apple, Facebook'],['Divers','Flame, Amplitude, Dio']],
+role:'Projet personnel : conception, développement de l’application et du backend, publication.'}
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const img=n=>`img/${n}.webp`;
+
+// home: fan + grid
+const fan=document.getElementById('fan');
+const pos=[[0,'-8deg',0],[17,'-3deg',3],[34,'0deg',5],[51,'3deg',3],[68,'8deg',0]];
+fan.innerHTML=A.map((a,i)=>{const p=pos[i];const s=a.id==='spicy-map'?'tri-2':a.shots[0];const src=a.id==='spicy-map'?null:img(a.shots[0]);return `<a href="#${a.id}" style="left:${p[0]}%;transform:rotate(${p[1]});z-index:${p[2]};bottom:${i%2?'6%':'0'}" aria-label="${esc(a.name)}">${src?`<img src="${src}" alt="Capture de ${esc(a.name)}" loading="eager">`:`<div style="background:${a.b};aspect-ratio:9/19.5;display:grid;place-items:center;padding:16%"><img src="${a.icon}" alt="${esc(a.name)}"></div>`}</a>`}).join('');
+
+document.getElementById('appGrid').innerHTML=A.map(a=>`<a class="app" href="#${a.id}" style="--b:${a.b}">
+<div class="shot">${a.wide?`<div style="display:grid;place-items:center;height:100%;padding:12px"><img src="${a.icon}" alt="" style="object-fit:contain;height:auto"></div>`:`<img src="${img(a.shots[0])}" alt="" loading="lazy">`}</div>
+<div><h3><img src="${a.icon}" alt="">${esc(a.name)}</h3><div class="kind">${esc(a.kind)}</div><p>${esc(a.short)}</p>
+<ul class="chips">${a.chips.map(c=>`<li>${esc(c)}</li>`).join('')}</ul><span class="more">Voir le projet →</span></div></a>`).join('');
+
+// detail page
+const page=document.getElementById('page');
+function theme(a){
+  const t=a.th||{},p=page.style,d=document.body.style;
+  const v={'--hf':t.hf||'','--hw':t.hw||'','--hs':t.hs||'','--bf':t.bf||'','--bg':t.bg||'','--ink':t.ink||'','--mute':t.mute||'','--card':t.card||'','--line':t.line||'','--fb':t.fb||''};
+  for(const k in v){if(v[k]!=='')p.setProperty(k,v[k]);else p.removeProperty(k)}
+  d.background=t.bg||'';
+  const n=document.querySelector('nav.top').style;for(const k of ['--bg','--ink','--mute','--card','--line'])v[k]!==''?n.setProperty(k,v[k]):n.removeProperty(k);n.color=t.ink||'';n.fontFamily=t.bf||'';
+}
+function render(a){
+  theme(a);
+  const i=A.indexOf(a),prev=A[(i+A.length-1)%A.length],next=A[(i+1)%A.length];
+  const stores=a.stores.map(s=>`<a class="store" href="${s[1]}" target="_blank" rel="noopener"><small>Disponible sur</small><b>${s[0]}</b></a>`).join('')+(a.site?`<a class="store ghost" href="${a.site[1]}" target="_blank" rel="noopener"><small>Site</small><b>${esc(a.site[0])}</b></a>`:'');
+  page.innerHTML=`
+<section class="ph band" style="--b:${a.b};--t:${a.t}"><div class="wrap">
+ <div>
+  <a class="back" href="#apps">← Toutes les applications</a>
+  <div class="id"><img src="${a.icon}" alt=""><div><h1 class="${a.th&&a.th.neon?'neon':''}">${esc(a.name)}</h1><div class="kind">${esc(a.kind)}</div></div>${a.hm?`<img class="hm" src="${img(a.hm)}" alt="">`:''}</div>
+  <p class="tag">${esc(a.tag)}</p>
+  <div class="stores">${stores}</div>
+  ${a.note?`<p class="note">${esc(a.note)}</p>`:''}
+ </div>
+ <div>
+  <div class="shots" id="shots" tabindex="0" aria-label="Captures d'écran">${a.shots.map((s,k)=>`<figure class="${a.wide?'wide':''}"><img src="${img(s)}" alt="Capture ${k+1} de ${esc(a.name)}"></figure>`).join('')}</div>
+  ${a.shots.length>1?`<div class="ctrl"><button id="pv" aria-label="Capture précédente">‹</button><button id="nx" aria-label="Capture suivante">›</button></div>`:''}
+ </div>
+</div></section>
+<section class="band body" style="--k:${a.k}"><div class="wrap">
+ <div>
+  <section><h2>Le problème</h2>${a.problem.map(p=>`<p>${esc(p)}</p>`).join('')}</section>
+  <section><h2>Fonctionnalités</h2><ul class="feat">${a.feat.map((f,j)=>a.masc&&a.masc[j]?`<li class="m"><div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div><img src="${img(a.masc[j])}" alt="" loading="lazy"></li>`:`<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span></li>`).join('')}</ul></section>
+ </div>
+ <aside class="side">
+  <div class="figs">${a.figs.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div>
+  <section class="stack"><h2>Stack</h2><dl>${a.stack.map(s=>`<div><dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd></div>`).join('')}</dl></section>
+  <section class="role"><h2>Mon rôle</h2><p>${esc(a.role)}</p></section>
+ </aside>
+</div></section>
+<section class="band pn"><div class="wrap">
+ <a href="#${prev.id}"><small>Précédent</small><b>${esc(prev.name)}</b></a>
+ <a href="#${next.id}"><small>Suivant</small><b>${esc(next.name)}</b></a>
+</div></section>`;
+  const sh=document.getElementById('shots'),step=()=>sh.firstElementChild.getBoundingClientRect().width+14;
+  const pv=document.getElementById('pv'),nx=document.getElementById('nx');
+  if(pv){pv.onclick=()=>sh.scrollBy({left:-step(),behavior:'smooth'});nx.onclick=()=>sh.scrollBy({left:step(),behavior:'smooth'});}
+  sh.addEventListener('keydown',e=>{if(e.key==='ArrowRight')sh.scrollBy({left:step()});if(e.key==='ArrowLeft')sh.scrollBy({left:-step()})});
+}
+function route(){
+  const h=location.hash.slice(1),a=A.find(x=>x.id===h);
+  document.querySelectorAll('#navApps a').forEach(l=>l.toggleAttribute('aria-current',l.getAttribute('href')==='#'+h));
+  if(a){render(a);document.body.classList.add('detail');document.title=a.name+' · Ludovic Rocher';window.scrollTo(0,0);}
+  else{document.body.classList.remove('detail');document.body.style.background='';theme({});document.title='Ludovic Rocher portfolio';if(h&&h!=='accueil'){const t=document.getElementById(h);if(t)t.scrollIntoView();}else window.scrollTo(0,0);}
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
